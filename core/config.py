@@ -8,8 +8,9 @@ class Settings(BaseSettings):
 
 #  database connection  
     database_url : str 
-
-    model_config = SettingsConfigDict(
+    
+# model_config = SettingsConfigDict means :{"When creating my settings, also look inside the .env file for configuration values.}"
+    model_config = SettingsConfigDict (
         env_file = ".env"
 
     )  

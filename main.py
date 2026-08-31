@@ -6,7 +6,7 @@ from db.database import session, engine
 from db.db_model import Base
 
 
-app = FastAPI()
+app = FastAPI(title = "THIS IS MY FASTAPI TUTORIAL")
 
 @app.get("/")
 def greet():
